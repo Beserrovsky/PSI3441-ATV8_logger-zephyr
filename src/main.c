@@ -20,7 +20,7 @@ LOG_MODULE_REGISTER(logger_app, LOG_LEVEL_INF);
 #define ACCEL_NODE          DT_NODELABEL(mma8451q)
 
 /* Habilite (1) para aplicar o filtro FIR antes de enviar a amostra */
-#define USE_FIR_FILTER      0
+#define USE_FIR_FILTER      1
 
 #define FIR_TAPS             5
 #define QUEUE_DEPTH          32

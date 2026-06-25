@@ -1,0 +1,6 @@
+21:53:32:038 -> [00:00:00.001,000] [1;31m<err> FXOS8700: Could not get WHOAMI value[0m
+21:53:32:038 -> *** Booting Zephyr OS build zephyr-v40200 ***
+21:53:32:038 -> === Atividade 8 - Aquisicao de Dados em Tempo Real ===
+21:53:32:038 -> Fonte: Acelerometro MMA8451Q, eixo Z | Filtro FIR: ATIVADO
+21:53:32:049 -> Formato dos dados: seq,timestamp_ms,valor_milli_(m/s^2)
+21:53:32:051 -> [00:00:00.001,000] [1;31m<err> logger_app: Acelerometro MMA8451Q nao disponivel[0m
